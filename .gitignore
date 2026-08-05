@@ -1,0 +1,18 @@
+# data (download it yourself: python download_data.py)
+data/
+*.csv
+
+# generated output (rerun `python main.py` to regenerate)
+outputs/
+
+# scratch
+Download
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
